@@ -52,6 +52,17 @@
 .s01-overview a:focus-visible{outline:2px solid var(--pink);outline-offset:4px}
 @media print{.s01-overview-enlarge{display:none}}
 </style>
+<style>
+#direction .s04-scale{margin:1.3rem 0 1.45rem;padding:clamp(.85rem,2vw,1.25rem);border:1px solid var(--stroke);border-radius:.75rem;background:var(--lavender);break-inside:avoid}
+#direction .s04-scale .eyebrow{display:block;margin:0 0 .75rem;color:var(--ink);font-size:.75rem;font-weight:780;letter-spacing:.06em;text-transform:uppercase}
+#direction .s04-scale .steps{display:grid;grid-template-columns:minmax(0,1fr);gap:.65rem}
+#direction .s04-scale .step{min-width:0;padding:.9rem;border:1px solid var(--stroke);border-radius:.45rem;background:var(--paper)}
+#direction .s04-scale .step small{display:block;color:var(--pink);font-size:.71rem;font-weight:800;letter-spacing:.06em}
+#direction .s04-scale .step strong{display:block;margin:.26rem 0 .38rem;font:700 1.03rem/1.25 var(--display);color:var(--ink)}
+#direction .s04-scale .step p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.48}
+#direction .s04-scale .connection{margin:.85rem 0 0;padding-top:.65rem;border-top:1px solid var(--stroke);font-size:.83rem;font-weight:700;color:var(--ink)}
+@media(min-width:580px) and (max-width:760px),(min-width:900px){#direction .s04-scale .steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -145,6 +156,14 @@ Grouping resources wasn't the same as understanding how they supported the work 
 <blockquote>
 <p><strong>How might I move from a Category's big-picture context to focused daily action while keeping relevant projects, notes, and tools within reach?</strong></p>
 </blockquote>
+<figure class="s04-scale" aria-labelledby="change-of-scale-title">
+<figcaption class="eyebrow" id="change-of-scale-title">The experience at three levels</figcaption>
+<div class="steps">
+<div class="step"><small>BIG PICTURE</small><strong>See the whole</strong><p>Understand a Category and what remains.</p></div>
+<div class="step"><small>NEXT ACTION</small><strong>Choose a task</strong><p>Identify what advances the bigger work.</p></div>
+<div class="step"><small>FOCUSED WORK</small><strong>Make progress</strong><p>Keep relevant context within reach.</p></div></div>
+<p class="connection">Related information stays connected.</p>
+</figure>
 <h3 id="design-priorities">Design Priorities</h3>
 <p><strong>01 / See the whole picture</strong></p>
 <p>Make ongoing work, progress, and next steps scannable within a Category.</p>
