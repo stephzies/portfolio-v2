@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Stephanie OCampo</title>
+<meta name="description" content="Get in touch with Stephanie OCampo about product design projects, opportunities, and collaboration.">
+<meta name="theme-color" content="#faf9f6">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="contact.css">
+<script src="contact.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap masthead">
+<a class="brand" href="../" aria-label="Stephanie OCampo, home"><span class="mark" aria-hidden="true">S.</span><span><strong>Stephanie OCampo</strong><small>Product Designer</small></span></a>
+<nav aria-label="Main"><a href="../#work">Work</a><a href="../about/">About</a><a href="./" aria-current="page">Contact</a></nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="wrap contact-layout" aria-labelledby="contact-title">
+<div class="contact-intro">
+<p class="kicker signal">Contact</p>
+<h1 id="contact-title">Have something in mind? <em>Let's talk.</em></h1>
+<p>Whether it's a project, an opportunity, or a question, I'd love to hear from you.</p>
+<div class="direct-contact"><p class="kicker">Prefer email?</p><p class="contact-email" id="email-address">thatsteph80@gmail.com</p><button type="button" id="copy-email" class="copy-email">Copy email address <span aria-hidden="true">↗</span></button><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p></div>
+</div>
+<div class="contact-panel">
+<h2>Send a message</h2>
+<p class="panel-intro">A few details are all I need.</p>
+<form id="contact-form" method="POST" action="https://api.web3forms.com/submit" novalidate>
+<input type="hidden" name="access_key" value="d51f5827-2cec-4dbd-a96c-6179ce5bed6f">
+<input type="hidden" name="subject" value="New message from stepho.site">
+<input type="hidden" name="from_name" value="Stepho Portfolio">
+<div class="botcheck" aria-hidden="true"><label>Leave empty<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
+<div class="field"><label for="contact-name">Name <span aria-hidden="true">*</span></label><input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Your name"></div>
+<div class="field"><label for="contact-email">Email <span aria-hidden="true">*</span></label><input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></div>
+<div class="field"><label for="contact-message">Message <span aria-hidden="true">*</span></label><textarea id="contact-message" name="message" rows="6" maxlength="5000" required placeholder="What's on your mind?"></textarea></div>
+<button type="submit" id="send-message" class="button send-message" disabled>Send message <span aria-hidden="true">↗</span></button>
+<p id="form-status" role="status" aria-live="polite" class="form-status">The message form is being connected. For now, please use the email address on this page.</p>
+</form>
+</div>
+</section>
+</main>
+<footer class="wrap sitefoot"><span>Stephanie OCampo <span class="dim">/ Product Designer</span></span><a href="../#work">Selected work <span aria-hidden="true">↗</span></a></footer>
+</body>
+</html>
