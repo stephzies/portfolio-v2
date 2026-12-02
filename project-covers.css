@@ -31,3 +31,23 @@
 @media(prefers-reduced-motion:reduce){
  .project-link .cover-chrome,.project-link .cover-handset{transition:none!important;transform:none!important}
 }
+
+.cover--trip .cover-trip-image {
+ position:absolute;
+ inset:0;
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ transition:transform 260ms cubic-bezier(.2,.75,.25,1);
+}
+.project-link:focus-visible .cover-trip-image,
+.project-link[data-selected="true"] .cover-trip-image {transform:scale(1.025)}
+@media(hover:hover){
+ .project-link:hover .cover-trip-image{transform:scale(1.04)}
+}
+@media(min-width:441px) and (max-width:760px){
+ .cover--trip .cover-trip-image{object-fit:contain}
+}
+@media(prefers-reduced-motion:reduce){
+ .cover--trip .cover-trip-image{transition:none;transform:none!important}
+}

@@ -1,1 +1,125 @@
-.trip-kit .trip-meta{margin-top:1.1rem;font-size:.88rem;color:var(--muted);max-width:65ch}.trip-kit .trip-meta span{padding-inline:.17rem}.trip-kit .trip-phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.65rem,2.5vw,1.5rem);background:#f1edf3;border:1px solid var(--stroke);border-radius:.8rem;padding:clamp(.65rem,2vw,1.4rem);margin:1.35rem 0 0}.trip-kit .trip-phones figure{min-width:0;margin:0;text-align:center}.trip-kit .trip-phones figure a{display:flex;align-items:flex-start;justify-content:center;background:#faf8fb;border:1px solid var(--stroke);border-radius:.6rem;padding:.65rem;height:clamp(16rem,42vw,24rem)}.trip-kit .trip-phones img{object-fit:contain;object-position:center top;max-height:100%;width:auto;max-width:100%;border:0;background:transparent}.trip-kit .study-figure>a{display:block}.trip-kit .trip-findings{border-top:1px solid var(--stroke);padding:0;margin:1.3rem 0 0;list-style:none}.trip-kit .trip-findings li{padding:.62rem 0;border-bottom:1px solid var(--stroke)}.trip-kit .trip-steps{padding-left:1.4rem;margin:1rem 0;font-weight:650}.trip-kit .trip-steps li{padding-block:.18rem}.trip-kit .trip-steps li::marker{color:var(--pink);font-weight:800}.trip-kit .trip-proof{margin-top:1rem;background:#f1edf3;padding:.85rem 1rem;border-radius:.55rem}.trip-kit summary{cursor:pointer;color:var(--pink);font-weight:700}.trip-kit summary:focus-visible{outline:3px solid var(--pink);outline-offset:3px}@media(max-width:380px){.trip-kit .trip-phones figure a{height:13rem;padding:.35rem}}
+.trip-review {
+  max-width: 1080px;
+  padding: 48px 44px 64px;
+  color: #282326;
+  font: 17px/1.65 system-ui, sans-serif;
+}
+
+.trip-intro { padding: 40px 0 12px; }
+.trip-review h1,
+.trip-review h2,
+.trip-review h3 {
+  font-family: Georgia, serif;
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.trip-review h1 { font-size: clamp(38px, 7vw, 88px); margin: 20px 0; }
+.trip-review h2 { font-size: clamp(32px, 4vw, 52px); margin: 12px 0 24px; }
+.trip-review h3 { font-size: 30px; margin: 36px 0 12px; }
+.trip-review h4 { font-size: 20px; margin: 24px 0 10px; }
+.trip-review p { max-width: 76ch; margin: 0 0 16px; }
+.trip-review section { padding: 52px 0; border-top: 1px solid #d8cec4; }
+.trip-review .eyebrow {
+  color: #8b4966;
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.trip-review .lede { font-size: 22px; color: #61565a; }
+.trip-review .meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  font-size: 13px;
+  color: #655a60;
+  margin: 24px 0;
+}
+
+.trip-review figure { margin: 24px 0; }
+.trip-review img { border-radius: 5px; }
+.trip-intro figure img { border-radius: 12px; }
+.trip-review figcaption,
+.trip-review .caption { font-size: 13px; color: #655a60; margin: 10px 0 20px; }
+.trip-image-link { display: block; border-radius: 5px; }
+.trip-review .callout {
+  border-left: 4px solid #a35d7c;
+  padding: 18px 24px;
+  margin: 30px 0;
+  font: 30px/1.3 Georgia, serif;
+  background: #eee5e9;
+}
+
+.trip-review .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.trip-review .cards > div { border-top: 2px solid #ad7891; padding: 14px; background: #f0e9e5; }
+.trip-review .cards p { font-size: 14px; margin: 6px 0; }
+.trip-review .tablewrap { overflow: auto; }
+.trip-review table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 18px 0; }
+.trip-review th,
+.trip-review td { text-align: left; padding: 12px; border-bottom: 1px solid #d9cfc7; vertical-align: top; }
+.trip-review th { background: #e9dfe7; color: #643e56; }
+.trip-review details { margin: 20px 0; }
+.trip-review summary { cursor: pointer; color: #824660; font-weight: 600; }
+.trip-review summary:focus-visible { outline: 3px solid var(--pink); outline-offset: 4px; }
+.trip-review .phones,
+.trip-review .finalgrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.trip-review .phones img { max-height: 420px; object-fit: contain; }
+.trip-review .finalgrid figure { margin: 0; }
+.trip-review .wallet { background: #eee7ee; padding: 30px; margin-top: 42px; border-radius: 8px; }
+.trip-review .wallet h3 { font-size: 42px; }
+.trip-review .retrospective { margin-top: 36px; }
+.trip-review .comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 24px 0;
+}
+
+.trip-review .comparison > div { background: #eee7ee; border: 1px solid #d8cbd5; border-radius: 8px; padding: 20px; }
+.trip-review .comparison p { font-size: 15px; margin-top: 12px; }
+.trip-review .branch { padding: 10px; margin: 8px 0; background: #faf7f3; border-radius: 5px; font-size: 14px; }
+.trip-review .navstrip {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: #fff;
+  border: 1px solid #d8cbd5;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.trip-review .navstrip strong { color: #39265f; }
+
+@media (max-width: 650px) {
+  .trip-review { padding: 24px 2px 48px; }
+  .trip-review .phones,
+  .trip-review .finalgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .trip-review .comparison { grid-template-columns: 1fr; }
+  .trip-review .wallet { padding: 16px; }
+  .trip-review .wallet h3 { font-size: 32px; }
+  .trip-review section { padding: 36px 0; }
+  .trip-review th,
+  .trip-review td { padding: 8px; }
+  .trip-review .callout { font-size: 24px; }
+  .trip-review .navstrip { font-size: 14px; }
+}
+
+@media (max-width: 420px) {
+  .trip-review .finalgrid figcaption { font-size: 12px; }
+  .trip-review table { overflow-wrap: anywhere; }
+}

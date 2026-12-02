@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trip Kit Case Study | Stephanie OCampo</title>
-<meta name="description" content="Trip Kit, a 2021 product design case study about finding essential travel information and making access to personal documents deliberate.">
+<meta name="description" content="Trip Kit explores how travel planning could adapt to changing needs during the pandemic, with a 2026 concept refinement of the Wallet.">
 <meta name="theme-color" content="#faf9f6"><link rel="icon" href="data:,"><link rel="stylesheet" href="../styles.css">
 <link rel="stylesheet" href="trip-kit.css">
 </head>
@@ -13,92 +13,209 @@
 <a class="brand" href="../" aria-label="Stephanie OCampo, home"><span class="mark" aria-hidden="true">S.</span><span><strong>Stephanie OCampo</strong><small>Product Designer</small></span></a>
 <nav aria-label="Main"><a href="../#work">Work</a><a href="../about/">About</a><a href="../contact/">Contact</a></nav>
 </header>
-<main id="main" tabindex="-1">
-<div class="wrap casehead">
-<p class="kicker signal">Selected work / 02</p>
-<h1>Trip Kit</h1>
-<p class="subtitle">Find what matters. When it matters.</p>
-<p class="lead">Making essential travel information easier to navigate during pandemic-era uncertainty, with intentional access to personal documents.</p>
-<p class="trip-meta"><strong>Role:</strong> Independent product designer <span aria-hidden="true">·</span> <strong>Scope:</strong> Research, interaction design, and prototyping <span aria-hidden="true">·</span> <strong>Project:</strong> 2021 mobile prototype</p>
+<main id="main" class="wrap trip-review" tabindex="-1">
+<header class="trip-intro"><div class="eyebrow">Trip Kit</div>
+<h1>Find what matters.<br>When it matters.</h1>
+<p class="lede">Adapting a travel planning experience to meet the changing needs of travelers during a global pandemic.</p>
+<div class="meta"><span>Conceptual product redesign</span><span>2021 · UX student project</span><span>Research, strategy, design &amp; evaluation</span></div>
+<figure><img alt="Trip Kit refined brand identity with Home and Boston trip overview mockups" src="assets/hero.webp" width="1536" height="1024" fetchpriority="high" decoding="async"><figcaption>2026 concept refinement · Trip Kit product identity and travel planning experience.</figcaption>
+</figure>
+</header>
+<section id="s1" aria-labelledby="s1-title"><div class="eyebrow">01 / Overview &amp; Challenge</div>
+<h2 id="s1-title">A product facing a changing world</h2>
+<p>Trip Kit is a travel planning app designed to bring itineraries, reservations, maps and trip details together in one place.</p>
+<p>When COVID-19 disrupted the travel industry, the challenge extended beyond a decline in travel itself. Even those who continued to travel were engaging less with Trip Kit.</p>
+<p>I wanted to understand why. How had travelers’ needs and priorities changed? Where were existing travel planning tools falling short? What could Trip Kit offer to become relevant again?</p>
+<p>My goal was to expand the product’s existing capabilities while preserving the simplicity of the experience.</p>
+<div class="callout">How might we adapt Trip Kit to meet the evolving needs of travelers and encourage renewed engagement without introducing unnecessary complexity?</div>
+</section>
+<section id="s2" aria-labelledby="s2-title"><div class="eyebrow">02 / Discovery &amp; Research</div>
+<h2 id="s2-title">Understanding what changed</h2>
+<p>Before deciding how to expand Trip Kit’s functionality, I needed to understand how the pandemic had changed the travel experience.</p>
+<p>I approached discovery from two perspectives: the evolving needs of travelers and the ways existing travel products were responding to those needs.</p>
+<h3>Listening to travelers</h3>
+<p>Through user interviews, I explored how people were planning and managing their trips, the challenges they encountered and what they felt was missing from their existing travel tools.</p>
+<figure><a class="trip-image-link" href="assets/interview-synthesis.jpg"><img alt="Themes from traveler interviews" src="assets/interview-synthesis.jpg" width="1774" height="887" loading="lazy" decoding="async"></a><figcaption>Themes from traveler interviews</figcaption>
+</figure>
+<p>The interviews revealed a combination of familiar travel needs and emerging concerns. Travelers wanted easier access to essential information, greater flexibility and tools that could help them navigate new travel requirements.</p>
+<p>Concerns about physical contact also revealed a need for alternative ways to present and exchange important travel documents.</p>
+<div class="cards"><div><b>Organized information</b><p>Trip details in one place</p>
 </div>
-<section class="wrap primer" aria-labelledby="summary">
-<p class="kicker">Case study summary</p>
-<h2 id="summary">Quick access, with a clear boundary</h2>
-<div class="primer-grid">
-<div><h3>Problem</h3><p>Itineraries and changing travel requirements were scattered across tools.</p></div>
-<div><h3>Design choice</h3><p>Use the trip as the starting point and make access to personal documents a distinct Wallet interaction.</p></div>
-<div><h3>Evidence</h3><p>Discovery interviews, competitive analysis, and reported feedback on a mobile prototype.</p></div>
+<div><b>Offline access</b><p>Maps and documents</p>
+</div>
+<div><b>Group planning</b><p>Collaborative tools</p>
+</div>
+<div><b>Contactless documents</b><p>Present without exchanging paperwork</p>
+</div>
+<div><b>Testing locations</b><p>Find relevant COVID testing sites</p>
+</div>
+</div>
+<h3>Looking at the competitive landscape</h3>
+<p>I examined five travel planning and adjacent products, evaluating their functionality, information organization, interface design, strengths and limitations.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th scope="col">Product examined</th><th scope="col">Relevant capabilities observed</th><th scope="col">Limitations recorded</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>KAYAK</td><td>Booking, trip organization, maps</td><td>Inaccurate alerts; broad functionality</td></tr>
+<tr>
+<td>TripIt</td><td>Consolidated itinerary, offline access</td><td>Paywall; manual entry when emails fail</td></tr>
+<tr>
+<td>Wanderlog</td><td>Maps, group planning, offline access</td><td>Useful features behind paid tier</td></tr>
+<tr>
+<td>Apple Wallet</td><td>Vaccination cards, boarding passes, contactless presentation</td><td>iOS-only; acceptance limitations</td></tr>
+<tr>
+<td>Cash App</td><td>Contactless payments</td><td>Acceptance and customer support limitations</td></tr>
+</tbody>
+</table>
+</div>
+<details><summary>View original five-product analysis</summary><figure><a class="trip-image-link" href="assets/competitive-analysis.jpg"><img alt="Original competitive research" src="assets/competitive-analysis.jpg" width="1830" height="1512" loading="lazy" decoding="async"></a><figcaption>Original competitive research</figcaption>
+</figure>
+</details>
+<p>While these products offered valuable travel planning tools, the emerging needs introduced by the pandemic had yet to be adequately addressed by the products I examined.</p>
+<h3>Finding the opportunity</h3>
+<p>The research revealed an opportunity to expand Trip Kit’s existing capabilities while preserving the familiarity and simplicity of the experience.</p>
+<div class="callout">Travel was becoming more complicated. Managing it didn’t have to be.</div>
+</section>
+<section id="s3" aria-labelledby="s3-title"><div class="eyebrow">03 / Product Strategy &amp; Prioritization</div>
+<h2 id="s3-title">Expanding value, preserving simplicity</h2>
+<p>The research revealed opportunities to make Trip Kit more relevant, but expanding its capabilities also introduced the risk of complicating the existing experience.</p>
+<p>I needed to determine which additions would provide meaningful value to travelers.</p>
+<h3>Prioritizing opportunities</h3>
+<p>I evaluated potential features based on their anticipated impact and complexity, using the research findings to guide my priorities.</p>
+<figure><a class="trip-image-link" href="assets/prioritization.jpg"><img alt="Original impact / complexity matrix. QR-based trip information and testing maps appear among the higher-impact opportunities." src="assets/prioritization.jpg" width="1830" height="1447" loading="lazy" decoding="async"></a><figcaption>Original impact / complexity matrix. QR-based trip information and testing maps appear among the higher-impact opportunities.</figcaption>
+</figure>
+<h3>Building on what already worked</h3>
+<p>My approach was to preserve the familiar travel planning experience while introducing resources that addressed emerging needs.</p>
+<p>The existing functionality provided a natural foundation for organizing travel requirements and COVID-related resources. I also explored how important personal documents could fit into the experience.</p>
+<div class="cards"><div><b>Preserve</b><p>Itineraries · reservations · maps · notes · trip organization</p>
+</div>
+<div><b>Expand</b><p>Contactless documents · COVID resources · other emerging needs</p>
+</div>
+</div>
+<p>This established a guiding principle for the redesign: every new feature needed to earn its place without making the overall experience more difficult to navigate.</p>
+<p>The next challenge was translating that strategy into an intuitive interface.</p>
+</section>
+<section id="s4" aria-labelledby="s4-title"><div class="eyebrow">04 / Interaction Design &amp; Iteration</div>
+<h2 id="s4-title">Making complexity feel manageable</h2>
+<p>With the product direction established, I began exploring how the expanded functionality could fit naturally within the existing travel planning experience.</p>
+<h3>Organizing around the trip</h3>
+<p>In the original concept, I used the individual trip as the central organizing principle, giving travelers a consistent starting point for accessing relevant information and resources.</p>
+<p>Through early wireframes, I explored different navigation patterns, information hierarchies and visual treatments.</p>
+<div class="phones"><figure><a class="trip-image-link" href="assets/early-overview.jpg"><img alt="Early trip overview" src="assets/early-overview.jpg" width="375" height="1078" loading="lazy" decoding="async"></a><figcaption>Early trip overview</figcaption>
+</figure>
+<figure><a class="trip-image-link" href="assets/grid-navigation.jpg"><img alt="Grid-based feature navigation" src="assets/grid-navigation.jpg" width="375" height="1078" loading="lazy" decoding="async"></a><figcaption>Grid-based feature navigation</figcaption>
+</figure>
+<figure><a class="trip-image-link" href="assets/list-navigation.jpg"><img alt="List-based feature navigation" src="assets/list-navigation.jpg" width="375" height="812" loading="lazy" decoding="async"></a><figcaption>List-based feature navigation</figcaption>
+</figure>
+<figure><a class="trip-image-link" href="assets/trip-hierarchy.jpg"><img alt="Trip-specific color and hierarchy" src="assets/trip-hierarchy.jpg" width="393" height="852" loading="lazy" decoding="async"></a><figcaption>Trip-specific color and hierarchy</figcaption>
+</figure>
+</div>
+<h3>Designing with feedback</h3>
+<p>User testing was integrated throughout the design process. As I developed flows and wireframes, I evaluated how easily participants could recognize features, navigate between screens and understand the purpose of different interactions.</p>
+<p>Feedback revealed a preference for familiar calendar and list patterns. Some icons were difficult to recognize, while similarities between screen layouts made their individual purposes less apparent.</p>
+<p>These findings informed a clearer visual hierarchy, more recognizable navigation and greater differentiation between screens.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th scope="col">Feedback from five comparative prototype tests</th><th scope="col">Design response</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>Calendar and list view preferred</td><td>Keep familiar date context and list navigation</td></tr>
+<tr>
+<td>Icons distracting or hard to recognize</td><td>Simplify icon treatment</td></tr>
+<tr>
+<td>Pages difficult to distinguish</td><td>Differentiate screen purposes visually</td></tr>
+<tr>
+<td>Straightforward flow and toggle locks liked</td><td>Retain clear access flow and visible lock states</td></tr>
+</tbody>
+</table>
+</div>
+<details><summary>View original testing summary</summary><figure><a class="trip-image-link" href="assets/testing-notes.jpg"><img alt="Original testing notes" src="assets/testing-notes.jpg" width="1790" height="826" loading="lazy" decoding="async"></a><figcaption>Original testing notes</figcaption>
+</figure>
+</details>
+<div class="wallet"><div class="eyebrow">FEATURED SOLUTION / THE WALLET</div>
+<h3>Designing for a contactless world</h3>
+<p>User interviews revealed a growing concern about physical contact when exchanging travel documents.</p>
+<p>At the same time, restaurants were adopting QR codes as an alternative to physical menus. I saw an opportunity to apply this emerging interaction pattern to travel.</p>
+<p>This inspired the design of a digital Wallet where travelers could access and present QR-enabled documents without physically exchanging paperwork. Given the sensitive nature of these documents, I incorporated a password-protected access step into the proposed flow.</p>
+<div class="cards"><div><b>01 · User need</b><p>Avoid exchanging physical documents</p>
+</div>
+<div><b>02 · Inspiration</b><p>Contactless restaurant QR menus</p>
+</div>
+<div><b>03 · Product response</b><p>A QR-enabled Wallet inside each trip</p>
+</div>
+</div>
+<h4>Mapping the interaction</h4>
+<figure><a class="trip-image-link" href="assets/wallet-task-flow.jpg"><img alt="Original Wallet task flow. The flow explicitly includes presenting the vaccination card for scanning." src="assets/wallet-task-flow.jpg" width="1190" height="192" loading="lazy" decoding="async"></a><figcaption>Original Wallet task flow. The flow explicitly includes presenting the vaccination card for scanning.</figcaption>
+</figure>
+<h4>Exploring the access states</h4>
+<figure><a class="trip-image-link" href="assets/wallet-wireframes.jpg"><img alt="Original Wallet wireframes. Select trip, open Wallet, unlock, select vaccination card and present it." src="assets/wallet-wireframes.jpg" width="1190" height="398" loading="lazy" decoding="async"></a><figcaption>Original Wallet wireframes. Select trip, open Wallet, unlock, select vaccination card and present it.</figcaption>
+</figure>
+</div>
+<div class="eyebrow retrospective">2026 / Retrospective refinement</div>
+<h3>Rethinking the Wallet</h3>
+<p>The initial concept placed a Wallet within each individual trip. Revisiting that structure revealed a risk of unnecessary duplication and extra navigation. Personal documents such as identification and vaccination records are relevant across multiple trips.</p>
+<p>I refined the concept into a universal Wallet, accessible directly from the persistent bottom navigation. Personal documents remain readily available, while trip-specific documents are organized by trip within the same Wallet.</p>
+<div class="comparison"><div><span class="eyebrow">Initial concept · 2021</span><h4>A Wallet for every trip</h4>
+<div class="branch">Boston trip → Wallet</div>
+<div class="branch">San Francisco trip → Wallet</div>
+<p>Risk of repeated documents and extra steps to reach personal records.</p>
+</div>
+<div><span class="eyebrow">Refined concept · 2026</span><h4>One Wallet, multiple contexts</h4>
+<div class="branch">Persistent navigation → Wallet</div>
+<div class="branch">Personal documents · Trip documents</div>
+<p>Store documents once and organize travel-specific items by trip.</p>
+</div>
 </div>
 </section>
-<div class="wrap case-layout">
-<nav class="toc" aria-label="Case study sections"><p class="kicker">In this case study</p><ol>
-<li><a href="#overview">Overview and challenge</a></li>
-<li><a href="#research">Research</a></li>
-<li><a href="#wallet">The key experience</a></li>
-<li><a href="#testing">Testing and refinement</a></li>
-<li><a href="#final-design">Final design</a></li>
-<li><a href="#reflection">Reflection</a></li>
-</ol></nav>
-<article class="story" aria-label="Trip Kit design process">
-<section id="overview" aria-labelledby="overview-title">
-<p class="kicker">01 / Overview and challenge</p>
-<h2 id="overview-title">Travel information was scattered. The stakes felt higher.</h2>
-<p>In 2021, travel planning meant managing reservations and itineraries alongside changing COVID-19 requirements. Interviews surfaced a practical problem: important information was scattered across email, apps, and websites, making it difficult to find at the moment it was needed. I explored a trip-centered mobile concept that could bring relevant resources together without treating sensitive documents like ordinary content.</p>
-<p class="insight"><strong>How might one trip-centered experience make essential resources easier to find while introducing a clear boundary around personal travel documents?</strong></p>
-<div class="trip-phones">
-<figure class="study-figure"><a href="trip-overview.webp" aria-label="View the full trip overview concept screen"><img src="trip-overview.webp" width="375" height="1094" alt="Blue-header Trip Kit overview with Favorites, Recents, and dated trip cards for Malibu, San Francisco, and Las Vegas." decoding="async"></a><figcaption>Trip overview</figcaption></figure>
-<figure class="study-figure"><a href="covid-resources.webp" aria-label="View the full COVID-19 resources concept screen"><img src="covid-resources.webp" width="310" height="620" alt="Red-header COVID-19 screen with a calendar, Favorites, Recents, and a list of travel health resources." decoding="async"></a><figcaption>COVID-19 resources</figcaption></figure>
+<section id="s5" aria-labelledby="s5-title"><div class="eyebrow">05 / Final Design</div>
+<h2 id="s5-title">A universal Wallet for real travel needs</h2>
+<p>The refined Trip Kit concept keeps familiar travel planning tools while giving important documents a dedicated destination. Travelers can open the Wallet from the main navigation without selecting a trip first.</p>
+<p>Personal documents are organized separately from trip-specific items, making a vaccination card easy to find regardless of the journey.</p>
+<h3>Present a vaccination card</h3>
+<div class="finalgrid"><figure><a class="trip-image-link" href="assets/wallet-home.webp"><img alt="Open the app — Tap Wallet in the bottom navigation." src="assets/wallet-home.webp" width="233" height="411" loading="lazy" decoding="async"></a><figcaption><strong>01 / Open the app</strong><br>Tap Wallet in the bottom navigation.</figcaption>
+</figure>
+<figure><a class="trip-image-link" href="assets/wallet-unlock.webp"><img alt="Unlock Wallet — Authenticate when required." src="assets/wallet-unlock.webp" width="234" height="411" loading="lazy" decoding="async"></a><figcaption><strong>02 / Unlock Wallet</strong><br>Authenticate when required.</figcaption>
+</figure>
+<figure><a class="trip-image-link" href="assets/wallet-documents.webp"><img alt="Choose a document — Select the vaccination card from Personal Documents." src="assets/wallet-documents.webp" width="237" height="411" loading="lazy" decoding="async"></a><figcaption><strong>03 / Choose a document</strong><br>Select the vaccination card from Personal Documents.</figcaption>
+</figure>
+<figure><a class="trip-image-link" href="assets/wallet-vaccination.webp"><img alt="Present your card — Display the proposed QR code for contactless scanning." src="assets/wallet-vaccination.webp" width="236" height="411" loading="lazy" decoding="async"></a><figcaption><strong>04 / Present your card</strong><br>Display the proposed QR code for contactless scanning.</figcaption>
+</figure>
 </div>
+<p class="caption">2026 Wallet concept with proposed Face ID, passcode access, and QR presentation.</p>
+<h3>Primary navigation</h3>
+<div class="navstrip"><span>Home</span><span>Calendar</span><strong>Wallet</strong><span>Profile</span></div>
+<p class="caption">Wallet remains accessible throughout the main app. Notes stay within trips; settings live within Profile.</p>
+<div class="callout">One Wallet. Multiple contexts. No unnecessary duplication.</div>
 </section>
-<section id="research" aria-labelledby="research-title">
-<p class="kicker">02 / Research</p>
-<h2 id="research-title">Travel planners and wallets answered different questions</h2>
-<p>I conducted five discovery interviews and reviewed a range of products. Travel planners such as KAYAK, TripIt, and Wanderlog highlighted patterns in trip organization and retrieval. Apple Wallet and Cash App offered a separate lens on presenting portable items. The research narrowed the problem from an all-in-one travel app toward clear navigation and access to key documents.</p>
-<h3>The needs that surfaced</h3>
-<ul class="trip-findings">
-<li><strong>Reduce the hunt.</strong> Travel details were buried in email and scattered across tools.</li>
-<li><strong>Keep the trip in view.</strong> The trip could provide a starting point for finding related resources.</li>
-<li><strong>Keep documents handy.</strong> Contactless access and offline availability came up as practical concerns.</li>
-</ul>
+<section id="s6" aria-labelledby="s6-title"><div class="eyebrow">06 / Looking Ahead</div>
+<h2 id="s6-title">Beyond the Wallet</h2>
+<p>The Wallet represents one opportunity to adapt Trip Kit to the changing needs of travelers.</p>
+<p>The research also revealed opportunities for further exploration, including offline access to essential information, collaborative trip planning and easier access to COVID-19 testing locations.</p>
+<div class="cards"><div><b>Offline access</b><p>Essential information without reliable connectivity</p>
+</div>
+<div><b>Collaborative planning</b><p>Tools for traveling together</p>
+</div>
+<div><b>Testing locations</b><p>Find and schedule testing appointments</p>
+</div>
+</div>
+<p>I later explored a locator and booking experience that would help travelers find testing locations and schedule appointments within the context of their trip.</p>
+<figure><a class="trip-image-link" href="assets/locator-redrawn-sketches.webp"><img alt="Four redrawn pencil sketches showing trip overview, COVID-19 resources, testing site locator and testing site details" src="assets/locator-redrawn-sketches.webp" width="1774" height="887" loading="lazy" decoding="async"></a><figcaption>Early sketches for the testing-site locator</figcaption>
+</figure>
+<figure><a class="trip-image-link" href="assets/locator-high-fidelity.jpg"><img alt="Testing-site locator and booking mockups" src="assets/locator-high-fidelity.jpg" width="2048" height="699" loading="lazy" decoding="async"></a><figcaption>Testing-site locator and booking mockups</figcaption>
+</figure>
 </section>
-<section id="wallet" aria-labelledby="wallet-title">
-<p class="kicker">03 / The key experience</p>
-<h2 id="wallet-title">The Wallet needed a different kind of friction</h2>
-<p>For ordinary trip resources, quick access was the goal. Presenting a personal vaccination document warranted a deliberate step. I focused the task flow on opening a document from the selected trip while making the protected state visible.</p>
-<ol class="trip-steps">
-<li>Choose a trip</li><li>Open Wallet</li><li>Enter password</li><li>Present document</li><li>Exit to locked state</li>
-</ol>
-<figure class="study-figure"><a href="wallet-wireframes.webp" aria-label="View the full Wallet wireframes"><img src="wallet-wireframes.webp" width="1190" height="398" alt="Seven wireframes showing the route from trip selection to Wallet, a password prompt, the unlocked Wallet, and a sample vaccination-card screen." loading="lazy" decoding="async"></a><figcaption>Wallet wireframes: choose a trip, unlock Wallet, and open an example document.</figcaption></figure>
-<p>The password prompt and locked state were prototype interactions. They did not implement or verify authentication.</p>
-</section>
-<section id="testing" aria-labelledby="testing-title">
-<p class="kicker">04 / Testing and refinement</p>
-<h2 id="testing-title">Feedback made the navigation clearer</h2>
-<p>I tested the Wallet flow and used feedback from a comparison of two mid-fidelity versions to refine the design. Participants preferred the list layout and straightforward flow. Decorative icons were hard to recognize, and similar-looking screens were hard to tell apart.</p>
-<h3>What changed after testing</h3>
-<p>I kept the calendar context, Favorites and Recents, and a clear route through Wallet. I made icons and labels easier to recognize, differentiated screens, and gave lists a clearer hierarchy.</p>
-<details class="trip-proof"><summary>View the original A/B feedback summary</summary><figure class="study-figure"><a href="testing-notes.webp" aria-label="View the full A/B feedback summary"><img src="testing-notes.webp" width="1448" height="668" alt="A/B feedback notes: participants liked the calendar, list view, straightforward flow, and toggle locks; some icons were distracting and similar pages were difficult to distinguish." loading="lazy" decoding="async"></a><figcaption>Reported preferences from the prototype comparison.</figcaption></figure></details>
-</section>
-<section id="final-design" aria-labelledby="final-design-title">
-<p class="kicker">05 / Final design</p>
-<h2 id="final-design-title">Familiar navigation. Intentional document access.</h2>
-<p>The final prototype paired trip-specific navigation and recognizable lists with a deliberate path to a personal document. Calendar context, Favorites and Recents supported wayfinding; Wallet made access to sensitive content a distinct action.</p>
-<ul class="trip-findings">
-<li><strong>Start with the trip.</strong> A selected itinerary anchors related tools and travel information.</li>
-<li><strong>Make options readable.</strong> Dates, familiar labels, and list navigation help people orient themselves.</li>
-<li><strong>Signal the boundary.</strong> The Wallet prototype shows a password gate before the document.</li>
-</ul>
-</section>
-<section id="reflection" aria-labelledby="reflection-title">
-<p class="kicker">06 / Reflection</p>
-<h2 id="reflection-title">The right friction depends on the task</h2>
-<p>Trip Kit taught me to distinguish unnecessary friction from an intentional access step. Familiar navigation helps travelers find everyday information quickly; presenting a personal document is a different task and calls for a more deliberate interaction.</p>
-<p>Testing also showed how easily decorative icons and overly similar screens can undermine otherwise straightforward flows. The result was a more deliberate prototype and a clearer understanding of which design choices deserved to stay.</p>
-<p class="insight"><strong>What I would test next:</strong> The Wallet journey under airport time pressure, with limited connectivity and different accessibility needs. Before release, I'd also validate the security and verification requirements.</p>
+<section id="s7" aria-labelledby="s7-title"><div class="eyebrow">07 / Reflection</div>
+<h2 id="s7-title">Designing for change</h2>
+<p>Trip Kit taught me the importance of understanding why a product is losing relevance before deciding how to improve it.</p>
+<p>The pandemic changed what travelers needed from familiar tools. Listening to users, examining the competitive landscape and observing how other industries were adapting helped me identify meaningful opportunities for the product.</p>
+<div class="callout">The experience reinforced a principle that continues to influence my work today: understanding the problem deeply makes it easier to arrive at a natural, intuitive solution.</div>
 </section>
 <a class="backlink" href="../#work">← Back to selected work</a>
-</article>
-</div>
 </main>
 <footer class="wrap sitefoot"><span>Stephanie OCampo <span class="dim">/ Product Designer</span></span><a href="#main">Back to top <span aria-hidden="true">↑</span></a></footer>
 </body>
