@@ -25,3 +25,6 @@
 @media(max-width:440px){.project-link{display:flex}.project-art{aspect-ratio:2.7;border-radius:.88rem .88rem 0 0;border-right:0;border-bottom:1px solid var(--stroke)}}
 @media(prefers-reduced-motion:reduce){.project-link,.project-link *, .project-link:hover,.project-link:active{transition:none!important;transform:none!important}}
 @media(forced-colors:active){.project-link[data-selected="true"]{outline:2px solid Highlight;outline-offset:-3px}}
+
+/* Consistent project type and date hierarchy. */
+.project-copy .project-date{display:block;letter-spacing:.055em;font-weight:700}

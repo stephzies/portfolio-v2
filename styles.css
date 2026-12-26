@@ -7,3 +7,7 @@
 @media print{.masthead,.sitefoot,.skip,.toc,.button{display:none}.case-layout{display:block}.story section{break-inside:auto}.study-figure{break-inside:avoid}.wrap{width:100%}}
 
 .portfolio-next{border-top:1px solid var(--stroke);padding-top:clamp(1.6rem,4vw,2.4rem);margin-top:clamp(1.6rem,4vw,2.4rem)}
+
+/* Let the longer professional title wrap without compressing the mark or nav. */
+.brand{min-width:0}.brand .mark,.masthead nav{flex-shrink:0}.brand>span:last-child{min-width:0}
+@media(max-width:350px){.masthead{flex-wrap:wrap;gap:.25rem;padding-block:.45rem}.masthead nav{gap:1rem;justify-content:flex-start}.brand small{font-size:.74rem}}
